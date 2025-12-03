@@ -50,3 +50,4 @@ git push -u origin main
 ```
 
 Se quiser, posso tentar criar o repositório remoto automaticamente (preciso do `gh` CLI autenticado) ou você pode me passar o URL remoto para eu adicionar e empurrar.
+# ProjetosCesar
